@@ -1,1 +1,1 @@
-# Sample-Mini-project
+# Mini-project
